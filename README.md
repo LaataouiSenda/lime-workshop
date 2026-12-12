@@ -15,11 +15,14 @@
 </p>
 
 ## What's in this repo
-
+<div align="center">
+  
 | File | Description |
 |------|-------------|
 | `LIME_workshop.ipynb` | The workshop notebook (comments and explanations in French) |
 | `testing_LIME.jpeg` | The test photo used in the notebook |
+
+</div>
 
 ## How to run it
 
