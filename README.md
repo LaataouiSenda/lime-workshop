@@ -1,6 +1,6 @@
-# Inside the Black Box: Can We Trust AI?
+<h1 align="center">Inside the Black Box: Can We Trust AI?</h1>
 
-A hands-on introduction to explainable AI with **LIME**, from my workshop at IMSET Sousse (12 May 2026).
+<p align="center">A hands-on introduction to explainable AI with <strong>LIME</strong>, from my workshop at IMSET Sousse (12 May 2026).</p>
 
 <p align="center">
   <img src="lime-heatmap.jpg" alt="A cat photo predicted as Egyptian cat (98%) next to its LIME heatmap, with green regions on the ears, eyes and whiskers" width="720">
@@ -8,9 +8,11 @@ A hands-on introduction to explainable AI with **LIME**, from my workshop at IMS
   <em>What LIME produces: green regions support the prediction. Illustration from the workshop slides (labels in French).</em>
 </p>
 
-The notebook explains one prediction of a pre-trained **ResNet50** on one photo: it shows what the model predicts, then draws a heatmap of the image regions that pushed the prediction up (green) or down (red).
+<p align="center">The notebook explains one prediction of a pre-trained <strong>ResNet50</strong> on one photo: it shows what the model predicts, then draws a heatmap of the image regions that pushed the prediction up (green) or down (red).</p>
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/laataouisenda/lime-workshop/blob/main/LIME_workshop.ipynb)
+<p align="center">
+  <a href="https://colab.research.google.com/github/laataouisenda/lime-workshop/blob/main/LIME_workshop.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+</p>
 
 ## What's in this repo
 
